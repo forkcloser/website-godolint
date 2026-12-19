@@ -1,0 +1,11 @@
+description: "The website for godolint: two static pages, no build step, every claim tested against the pinned linter"
+homepage: "https://godolint.forkcloser.org/"
+topics:
+  - cloudflare-pages
+  - css
+  - dockerfile
+  - godolint
+  - html
+  - linter
+  - static-site
+  - website
